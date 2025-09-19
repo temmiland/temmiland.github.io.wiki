@@ -10,8 +10,8 @@ A minimal template to quickly set up your **personal GitHub Pages** site.
 
 A detailed setup for different providers is available on separate pages:
 
-- [Namecheap Setup](docs/namecheap.md)
-- [Cloudflare Setup](docs/cloudflare.md)
+- [Namecheap Setup](https://github.com/temmiland/temmiland.github.io/wiki/Namecheap-Setup)
+- [Cloudflare Setup](https://github.com/temmiland/temmiland.github.io/wiki/Cloudflare-Setup)
 
 > Note: Each page contains step-by-step instructions to configure your custom domain with GitHub Pages.
 
