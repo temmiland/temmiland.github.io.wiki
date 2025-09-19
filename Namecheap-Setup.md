@@ -1,5 +1,4 @@
 # Namecheap Setup
-# Namecheap Setup
 
 [![Namecheap](https://img.shields.io/badge/<-Home-green)](https://github.com/temmiland/temmiland.github.io/wiki)
 [![Namecheap](https://img.shields.io/badge/Visit-Namecheap-orange)](https://www.namecheap.com/)
