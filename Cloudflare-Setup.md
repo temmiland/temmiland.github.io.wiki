@@ -1,5 +1,6 @@
 # Cloudflare Setup
 
+[![CloudFlare](https://img.shields.io/badge/<-Home-green)](https://github.com/temmiland/temmiland.github.io/wiki)
 [![Cloudflare](https://img.shields.io/badge/Visit-Cloudflare-blue)](https://www.cloudflare.com/)
 
 ### 📘 Official GitHub Documentation
